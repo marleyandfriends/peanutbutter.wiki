@@ -1,1 +1,1 @@
-Welcome to the peanutbutter wiki!
+Welcome to the peanutbutter wiki! Enjoy!
